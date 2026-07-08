@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.env
+
+# Raw data (regenerable via the notebook, keeps repo small)
+data/*.csv
+data/*.parquet
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store

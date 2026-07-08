@@ -1,0 +1,7 @@
+yfinance
+hmmlearn
+statsmodels
+pandas
+numpy
+matplotlib
+seaborn
